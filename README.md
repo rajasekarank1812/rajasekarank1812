@@ -11,13 +11,13 @@
 
 <p>
   <a href="YOUR_PORTFOLIO_LINK">
-    <img src="https://img.shields.io/badge/🌐_Portfolio-Visit-8B5CF6?style=for-the-badge" />
+    <img src="https://rajasekaran.bolt.host" />
   </a>
   <a href="YOUR_LINKEDIN_LINK">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+    <img src="https://www.linkedin.com/in/rajasekaran-1812rk/" />
   </a>
-  <a href="mailto:YOUR_EMAIL">
-    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+  <a href="https://www.behance.net/">
+    <img src="https://www.behance.net/rajak44" />
   </a>
 </p>
 
